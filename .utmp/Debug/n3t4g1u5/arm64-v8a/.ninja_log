@@ -1,0 +1,21 @@
+# ninja log v5
+2690	10365	7944999776535827	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	576a9dc5f7a2de80
+219	8532	7944999758036555	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	faabe0bc585af1e5
+851	8573	7944999758051686	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	b3f231a10dcbeba6
+3815	10040	7944999773450446	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	595e7246f639fbf6
+557	8725	7944999759830818	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	f62de09e1434c05a
+10366	11586	7944999788937493	D:/GAMES/mbl game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/n3t4g1u5/obj/arm64-v8a/libgame.so	55e2cd3104e15333
+1094	8889	7944999761713203	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	bb3f219ddbbd8ee5
+1	9313	7944999765966874	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e42e438fe8adc883
+1868	9664	7944999769490709	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	7e7f18674466327
+1448	2764	7945036412637342	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	ea0b41d7713f3af3
+2766	4601	7945036431208815	D:/GAMES/mbl game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/n3t4g1u5/obj/arm64-v8a/libswappywrapper.so	cc132c4a5bf628f4
+37	4762	7945036433083660	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	faabe0bc585af1e5
+155	4772	7945036433174737	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	b3f231a10dcbeba6
+637	4812	7945036433557740	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	bb3f219ddbbd8ee5
+256	4856	7945036434087428	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	f62de09e1434c05a
+985	5206	7945036437623880	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	595e7246f639fbf6
+389	5264	7945036438148197	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e42e438fe8adc883
+829	5418	7945036439697489	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	7e7f18674466327
+1233	5516	7945036440679159	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	576a9dc5f7a2de80
+5517	6588	7945036451397735	D:/GAMES/mbl game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/n3t4g1u5/obj/arm64-v8a/libgame.so	55e2cd3104e15333
